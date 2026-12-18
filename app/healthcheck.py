@@ -14,6 +14,12 @@ def health():
         service="ops-toolkit",
         time=now.strftime("%Y-%m-%dT%H:%M:%SZ"),
     )
+#Added /version so that users know exactly what is getting pulled
+@app.get("/version")
+def version():
+    return jsonify(
+        version="Version 0"
+    )
 
 
 if __name__ == "__main__":
